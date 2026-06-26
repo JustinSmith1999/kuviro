@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kuviro — More members from the ads you're already running</title>
+<meta name="description" content="Kuviro is a marketing agency for gyms and studios. We find why your ad clicks aren't turning into members, fix it, and show you exactly which ads work.">
+<link rel="canonical" href="https://kuviro.co/">
+<meta name="theme-color" content="#ff4d2e">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kuviro">
+<meta property="og:title" content="More members from the ads you're already running">
+<meta property="og:description" content="A marketing agency for gyms & studios. We find why your ad clicks aren't turning into members — and fix it.">
+<meta property="og:url" content="https://kuviro.co/">
+<meta property="og:image" content="https://kuviro.co/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+  .hero{position:relative;overflow:hidden;padding:140px 0 0;color:#fff;background:radial-gradient(120% 120% at 50% 0%,#ff6a44 0%,#ff4d2e 45%,#ec3f1d 100%)}
+  .hero::before{content:"";position:absolute;inset:0;opacity:.13;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:54px 54px;mask-image:radial-gradient(120% 90% at 50% 0%,#000 40%,transparent 80%)}
+  .hero-in{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:0 28px;text-align:center}
+  .hero .eyebrow{color:rgba(255,255,255,.85);display:block;margin-bottom:18px;letter-spacing:.08em;text-transform:uppercase;font-size:12.5px}
+  .hero h1{color:#fff;max-width:16ch;margin:0 auto}
+  .hero p{font-size:19px;color:rgba(255,255,255,.92);max-width:600px;margin:22px auto 0;line-height:1.55}
+  .hero-actions{display:flex;gap:13px;justify-content:center;margin-top:32px;flex-wrap:wrap}
+  .trust{margin-top:26px;font-size:14px;color:rgba(255,255,255,.85)}
+  .mock{position:relative;z-index:1;max-width:980px;margin:56px auto -90px;padding:0 28px}
+  .mock-card{background:#fff;border-radius:18px;box-shadow:0 50px 90px -40px rgba(40,10,0,.5),0 12px 28px -18px rgba(40,10,0,.25);overflow:hidden;color:var(--ink);text-align:left}
+  .mock-top{display:flex;align-items:center;gap:10px;padding:16px 20px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+  .mock-top .dot{width:9px;height:9px;border-radius:50%;background:var(--green)} .mock-top .live{color:var(--green);font-weight:600}
+  .mock-body{padding:24px 26px;display:grid;grid-template-columns:1.1fr 1fr;gap:26px}
+  .mock-eyebrow{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--faint);margin-bottom:5px}
+  .mock-rev{font-family:var(--head);font-size:44px;font-weight:700;letter-spacing:-.03em}
+  .mock-sub{font-size:13.5px;color:var(--muted);margin-top:2px} .mock-sub b{color:var(--green)}
+  .mock-stats{margin-top:18px;display:flex;flex-direction:column;gap:11px}
+  .mock-row{display:flex;align-items:center;gap:12px;font-size:13px}
+  .mock-row .lbl{width:98px;color:var(--muted);flex:none}
+  .mock-bar{flex:1;height:8px;border-radius:5px;background:var(--tint);overflow:hidden}
+  .mock-bar i{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--brand),#ff7a54)}
+  .mock-row .v{width:44px;text-align:right;font-weight:700;flex:none;font-variant-numeric:tabular-nums}
+  .mock-side{background:var(--tint);border-radius:12px;padding:18px}
+  .mock-side h4{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--faint);margin-bottom:12px}
+  .mock-ad{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+  .mock-ad:last-child{border-bottom:none} .mock-ad .g{color:var(--green);font-weight:700}
+  @media(max-width:680px){.mock-body{grid-template-columns:1fr;gap:18px}}
+  .logos{background:var(--tint);padding:130px 0 66px;border-bottom:1px solid var(--line)}
+  .logos .lbl{text-align:center;color:var(--faint);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:24px;font-weight:600}
+  .logos .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+  .logos .row span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 18px;color:var(--ink2);font-size:14px;font-weight:600}
+  .quote-wrap{max-width:900px;margin:0 auto;display:grid;grid-template-columns:120px 1fr;gap:34px;align-items:center}
+  .qavatar{width:120px;height:120px;border-radius:16px;background:linear-gradient(150deg,#ffd9cc,#ffb59c);display:grid;place-items:center;font-family:var(--head);font-weight:700;font-size:40px;color:#fff}
+  .quote-wrap q{font-family:var(--head);font-size:clamp(22px,2.6vw,30px);font-weight:600;letter-spacing:-.02em;line-height:1.35;quotes:none;color:var(--ink)}
+  .quote-wrap .who{margin-top:16px;font-size:14.5px;color:var(--muted)} .quote-wrap .who b{color:var(--ink)}
+  @media(max-width:600px){.quote-wrap{grid-template-columns:1fr;gap:18px;text-align:center}.qavatar{margin:0 auto}}
+  .niches{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:40px}
+  .niche{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 22px;text-align:center;min-width:150px;flex:1}
+  .niche .nm{font-family:var(--head);font-weight:600;font-size:16px}
+  .niche.on{border-color:var(--brand);background:var(--brand-soft)} .niche.on .nm{color:var(--brand-deep)}
+  .niche .nd{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .contact{background:radial-gradient(120% 130% at 50% 0%,#ff6a44,#ec3f1d);color:#fff}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .contact .eyebrow{color:rgba(255,255,255,.85)} .contact h2{color:#fff}
+  .contact .sub{color:rgba(255,255,255,.92);font-size:17px;margin-top:14px}
+  .contact ul{list-style:none;margin-top:22px;display:flex;flex-direction:column;gap:11px}
+  .contact ul li{padding-left:26px;position:relative;color:#fff;font-size:15.5px}
+  .contact ul li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:8px;border-left:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:rotate(-45deg)}
+  .form-card{background:#fff;border-radius:18px;padding:30px;box-shadow:0 40px 80px -34px rgba(40,10,0,.5)}
+  .field{margin-bottom:15px} .field.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .field label{display:block;font-size:12.5px;font-weight:600;color:var(--ink2);margin-bottom:6px}
+  .field input,.field select,.field textarea{width:100%;font-family:var(--body);font-size:14.5px;color:var(--ink);background:var(--tint);border:1px solid var(--line2);border-radius:9px;padding:12px 13px}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 3px rgba(255,77,46,.13)}
+  .field textarea{resize:vertical;min-height:84px}
+  .form-card .btn{width:100%;margin-top:4px} .fnote{font-size:12px;color:var(--faint);text-align:center;margin-top:12px}
+  .hp{position:absolute;left:-9999px}
+  .learn{display:inline-flex;align-items:center;gap:6px;margin-top:24px;font-weight:600;color:var(--brand-deep)}
+  .learn:hover{gap:9px}
+  @media(max-width:820px){.contact-grid{grid-template-columns:1fr;gap:32px}.field.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body id="top">
+
+<header class="nav on-hero" id="nav">
+  <div class="nav-in">
+    <a href="index.html" class="brand" aria-label="Kuviro home"><span class="ka">K</span>uviro</a>
+    <nav class="nav-links">
+      <a href="how-it-works.html">How it works</a>
+      <a href="integrations.html">Integrations</a>
+      <a href="case-study.html">Results</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="app/login.html">Log in</a>
+      <a href="#contact" class="nbtn">Free funnel review</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-in">
+    <span class="eyebrow">Marketing &amp; growth for gyms and studios</span>
+    <h1>More members from the ads you're already running.</h1>
+    <p>Kuviro finds why your ad clicks aren't turning into members, fixes it, and shows you exactly which ads work.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn white">Get your free funnel review</a>
+      <a href="how-it-works.html" class="btn outline-w">See how it works</a>
+    </div>
+    <div class="trust">Built by the team behind a 4-location NYC chain's growth system · audit pays for itself or it's free</div>
+  </div>
+  <div class="mock">
+    <div class="mock-card">
+      <div class="mock-top"><span class="dot"></span><span>Kuviro · all 4 locations · since launch</span><span class="live" style="margin-left:auto">● Live</span></div>
+      <div class="mock-body">
+        <div>
+          <div class="mock-eyebrow">Net profit · since launch</div>
+          <div class="mock-rev" style="color:#2faa5e">+$65,058</div>
+          <div class="mock-sub"><b>10.6× return on ad spend</b> &nbsp;·&nbsp; same budget</div>
+          <div class="mock-stats">
+            <div class="mock-row"><span class="lbl">Leads tracked</span><span class="mock-bar"><i style="width:96%"></i></span><span class="v">229</span></div>
+            <div class="mock-row"><span class="lbl">Paid trials</span><span class="mock-bar"><i style="width:62%"></i></span><span class="v">120</span></div>
+            <div class="mock-row"><span class="lbl">Conversion</span><span class="mock-bar"><i style="width:43%"></i></span><span class="v">43%</span></div>
+          </div>
+        </div>
+        <div class="mock-side">
+          <h4>Which ad brought them</h4>
+          <div class="mock-ad"><span>"New Year, Strong You"</span><span class="g">+34</span></div>
+          <div class="mock-ad"><span>"$0 Enrollment Week"</span><span class="g">+18</span></div>
+          <div class="mock-ad"><span>Front-desk walk-ins</span><span class="g">+9</span></div>
+          <div class="mock-ad" style="color:var(--faint)"><span>Untracked</span><span>0</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="logos">
+  <div class="wrap">
+    <div class="lbl">Works with the tools you already use — no rip-and-replace</div>
+    <div class="row"><span>MindBody</span><span>Mariana Tek</span><span>Stripe</span><span>Meta Ads</span><span>Google Ads</span><span>GoHighLevel</span><span>Twilio</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sh">
+      <span class="eyebrow">SOUND FAMILIAR?</span>
+      <h2>You're spending on ads. Members trickle in. And you can't tell what's working.</h2>
+      <p>It's rarely the ads. It's the gap between the click and the sign-up.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal"><div class="ic">?</div><h3>Your numbers don't match</h3><p>Facebook says 12 new members. Your front desk counted 5. You're budgeting off the wrong number.</p></div>
+      <div class="card reveal"><div class="ic">↘</div><h3>Leads disappear</h3><p>Someone fills out your form, never hears back, and assumes you're closed. You never knew.</p></div>
+      <div class="card reveal"><div class="ic">↺</div><h3>No follow-up</h3><p>Seven of ten don't join on the first visit. With nothing to bring them back, that's wasted ad spend.</p></div>
+    </div>
+    <div class="center"><a href="how-it-works.html" class="learn">See the 7 leaks we check →</a></div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">HOW IT WORKS</span>
+        <h2 style="margin-top:14px">Four steps. No vague retainer.</h2>
+        <p class="lead" style="margin-top:16px">You always know what's happening and what you're getting.</p>
+        <div class="steps" style="margin-top:26px">
+          <div class="step"><div class="n">1</div><div><div class="meta">Free · 15 minutes</div><h3>The Funnel Review</h3><p>A free call. We pinpoint the 2–3 places you're losing members and money. No report, no pitch.</p></div></div>
+          <div class="step"><div class="n">2</div><div><div class="meta">Paid · 30 days</div><h3>The Full Audit</h3><p>We trace every step from ad click to paid member and find every leak — ranked by what it's costing you.</p></div></div>
+          <div class="step"><div class="n">3</div><div><div class="meta">Paid · 60–90 days</div><h3>The Build</h3><p>We fix everything that matters — forms, tracking, follow-ups, and your own real-time dashboard. Done for you.</p></div></div>
+          <div class="step"><div class="n">4</div><div><div class="meta">Retainer · ongoing</div><h3>Operate &amp; Grow</h3><p>We keep watch so the leaks don't come back, and test one new way to grow each month.</p></div></div>
+        </div>
+        <a href="how-it-works.html" class="learn">How the system works in detail →</a>
+      </div>
+      <div class="reveal" style="background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 60px -34px rgba(20,22,30,.3);padding:22px">
+        <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:14px"><span>Front desk · leads to work</span><span>Updated just now</span></div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">
+          <div><div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--faint);margin-bottom:8px">New</div>
+            <div style="background:var(--tint);border-radius:9px;padding:10px;font-size:12px;margin-bottom:8px"><div style="font-weight:600">Maria G.</div><div style="color:var(--faint);font-size:11px">Meta · trial form</div></div>
+            <div style="background:var(--tint);border-radius:9px;padding:10px;font-size:12px"><div style="font-weight:600">Devon P.</div><div style="color:var(--faint);font-size:11px">Google · $0 week</div></div></div>
+          <div><div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--faint);margin-bottom:8px">Contacted</div>
+            <div style="background:var(--tint);border-radius:9px;padding:10px;font-size:12px"><div style="font-weight:600">Sam R.</div><div style="color:var(--faint);font-size:11px">Texted · 2h ago</div></div></div>
+          <div><div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--faint);margin-bottom:8px">Joined</div>
+            <div style="background:var(--tint);border-left:3px solid var(--green);border-radius:9px;padding:10px;font-size:12px"><div style="font-weight:600">Alex T.</div><div style="color:var(--green);font-size:11px">Member ✓</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="eyebrow">A CLIENT STORY</span>
+        <h2 style="margin-top:12px;color:#fff">From "ready to quit Facebook" to a real-time scoreboard.</h2>
+        <p style="color:#aeb4c0;font-size:16px;margin-top:18px">A four-location NYC fitness chain was spending on Facebook with no idea which ads produced members. We traced every click to a paid member and fixed the silent leaks in between. Their first five weeks on our system:</p>
+        <div class="score">
+          <div><div class="n" data-count="65" data-pre="+$" data-suf="K">+$65K</div><div class="l">net profit in the first five weeks</div></div>
+          <div><div class="n" data-count="120">120</div><div class="l">paid trials from 229 tracked leads</div></div>
+          <div><div class="n" data-count="10.6" data-dec="1" data-suf="×">10.6×</div><div class="l">return on ad spend — measured, not guessed</div></div>
+          <div><div class="n" data-count="43" data-suf="%">43%</div><div class="l">of paid trials converted to members</div></div>
+        </div>
+        <a href="case-study.html" class="learn" style="color:#ff8a6b">Read the full case study →</a>
+      </div>
+      <div>
+        <div class="darkpanel"><h4>What we found</h4><ul><li>A trial form silently dropping sign-ups for 9 days</li><li>Half their sales invisible to Facebook</li><li>The weakest location targeting people who already had a gym</li><li>No retargeting despite months of warm traffic</li></ul></div>
+        <div class="darkpanel built"><h4>What we built</h4><ul><li>A real-time dashboard across all 4 locations</li><li>A front-desk lead board with one-tap texting</li><li>In-person sales auto-synced to Facebook</li><li>A "$29 comeback" offer + automatic follow-ups</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="quote-wrap">
+      <div class="qavatar">B</div>
+      <div>
+        <q>“I was a month from killing our Facebook budget for good. Ninety days later we had more members walking in than ever — on the same spend.”</q>
+        <div class="who"><b>Owner</b> · 4-location fitness chain, New York</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">WHY STUDIOS CHOOSE KUVIRO</span><h2>We're operators and engineers — not a creative agency.</h2></div>
+    <div class="cards">
+      <div class="card reveal"><div class="ic">✦</div><h3>We fix, not just report</h3><p>Other agencies send a deck of problems and an invoice. We do the work — and you keep everything we build.</p></div>
+      <div class="card reveal"><div class="ic">↻</div><h3>One proven system</h3><p>Every client gets the same method. Not a new "strategy" each month.</p></div>
+      <div class="card reveal"><div class="ic">✓</div><h3>You only pay for what works</h3><p>If the audit doesn't find money worth more than it costs, you don't pay.</p></div>
+    </div>
+    <div class="niches">
+      <div class="niche on"><div class="nm">Gyms &amp; studios</div><div class="nd">Our home turf</div></div>
+      <div class="niche"><div class="nm">Med spas</div><div class="nd">Consults &amp; packages</div></div>
+      <div class="niche"><div class="nm">Dental groups</div><div class="nd">New-patient ads</div></div>
+      <div class="niche"><div class="nm">Real estate</div><div class="nd">Lead follow-up</div></div>
+      <div class="niche"><div class="nm">Home services</div><div class="nd">Quote requests</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="sh"><span class="eyebrow">PRICING</span><h2>Start small. Prove it pays. Then go further.</h2><p>Three plain stages, scoped to your studio after the free review.</p></div>
+    <div class="pkgs">
+      <div class="pkg"><div class="pn">The Growth Audit</div><div class="meta">FLAT ONE-TIME · 30 DAYS</div><div class="pd">Every leak found, documented, and ranked by revenue impact.</div><ul><li>Full ads-to-members teardown</li><li>Leaks ranked by what they cost you</li><li>A clear 90-day plan</li><li>Refunded if we don't find money</li></ul><a href="pricing.html" class="btn outline">See pricing</a></div>
+      <div class="pkg feat"><div class="pn">The Build</div><div class="meta">FIXED SCOPE · 60–90 DAYS</div><div class="pd">We fix everything costing you members — done for you.</div><ul><li>All the technical work, done for you</li><li>Your own real-time dashboard</li><li>A follow-up system that wins back leads</li><li>Audit fee credits toward the Build</li></ul><a href="#contact" class="btn brand">Book a call</a></div>
+      <div class="pkg"><div class="pn">Operate &amp; Grow</div><div class="meta">MONTHLY RETAINER</div><div class="pd">We keep watch and keep testing new ways to grow.</div><ul><li>We fix problems before you notice</li><li>One growth experiment a month</li><li>A monthly numbers review</li><li>Priority help when you need it</li></ul><a href="pricing.html" class="btn outline">See pricing</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <span class="eyebrow">FREE FUNNEL REVIEW</span>
+      <h2 style="margin-top:12px">Find out where your ad money is leaking.</h2>
+      <p class="sub">Tell us a little about your studio and we'll set up a free 15-minute review. No report, no commitment, no catch.</p>
+      <ul><li>A real second opinion on your funnel</li><li>The 2–3 leaks most likely costing you members</li><li>An honest read on whether we're a fit</li></ul>
+    </div>
+    <div class="form-card">
+      <form name="funnel-review" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+        <input type="hidden" name="form-name" value="funnel-review">
+        <p class="hp"><label>Don't fill this out: <input name="bot-field"></label></p>
+        <div class="field two"><div><label for="name">Your name</label><input id="name" name="name" type="text" required placeholder="Jane Smith"></div><div><label for="business">Studio name</label><input id="business" name="business" type="text" required placeholder="Your studio"></div></div>
+        <div class="field two"><div><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@studio.com"></div><div><label for="phone">Phone <span style="color:var(--faint);font-weight:400">(optional)</span></label><input id="phone" name="phone" type="tel" placeholder="(555) 123-4567"></div></div>
+        <div class="field two"><div><label for="locations">Locations</label><select id="locations" name="locations"><option>1</option><option>2–3</option><option>4–6</option><option>7+</option></select></div><div><label for="spend">Monthly ad spend</label><select id="spend" name="monthly_ad_spend"><option>Under $3K</option><option>$3K–$10K</option><option>$10K–$25K</option><option>$25K+</option></select></div></div>
+        <div class="field"><label for="msg">What's your biggest growth headache right now?</label><textarea id="msg" name="message" placeholder="e.g. We spend on Facebook but can't tell which ads bring members in…"></textarea></div>
+        <button type="submit" class="btn brand">Request my free funnel review</button>
+        <p class="fnote">We'll reply within one business day. No spam, ever.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a href="index.html" class="brand"><span class="ka">K</span>uviro</a>
+        <p class="fd">A marketing agency for gyms and studios. We find the silent leaks between your ad click and your paid member, fix them, and prove it with one dashboard.</p>
+      </div>
+      <div class="fcol"><h5>Agency</h5><a href="how-it-works.html">How it works</a><a href="integrations.html">Integrations</a><a href="case-study.html">Results</a><a href="pricing.html">Pricing</a></div>
+      <div class="fcol"><h5>Get started</h5><a href="#contact">Free funnel review</a><a href="app/login.html">Client login</a><a href="mailto:hello@kuviro.co">hello@kuviro.co</a></div>
+      <div class="fcol"><h5>Company</h5><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+    </div>
+    <div class="foot-bot"><span>© 2026 Kuviro</span><span>More members from the ads you're already running.</span></div>
+  </div>
+</footer>
+
+<div class="mcta"><a href="#contact">Get your free funnel review</a></div>
+
+<script>
+  var nav=document.getElementById('nav');
+  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY>40); }
+  onScroll(); window.addEventListener('scroll',onScroll,{passive:true});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    [].forEach.call(document.querySelectorAll('.reveal'),function(el,i){el.style.transitionDelay=((i%3)*0.07)+'s';io.observe(el);});
+    var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+    function fmt(v,dec,pre,suf){return pre+(dec?v.toFixed(dec):Math.round(v).toLocaleString())+suf;}
+    function countUp(el){var t=parseFloat(el.getAttribute('data-count')),dec=parseInt(el.getAttribute('data-dec')||'0',10),pre=el.getAttribute('data-pre')||'',suf=el.getAttribute('data-suf')||'';
+      if(reduce){el.textContent=fmt(t,dec,pre,suf);return;}var dur=1100,s=null;requestAnimationFrame(function f(ts){if(!s)s=ts;var p=Math.min((ts-s)/dur,1),e=1-Math.pow(1-p,3);el.textContent=fmt(t*e,dec,pre,suf);if(p<1)requestAnimationFrame(f);else el.textContent=fmt(t,dec,pre,suf);});}
+    var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){countUp(e.target);io2.unobserve(e.target);}});},{threshold:.5});
+    [].forEach.call(document.querySelectorAll('.score .n[data-count]'),function(el){io2.observe(el);});
+  }
+</script>
+</body>
+</html>
